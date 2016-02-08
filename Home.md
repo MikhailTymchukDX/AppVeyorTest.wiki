@@ -1,5 +1,3 @@
-Check out these other helpful articles:
-
 * [[Step-by-Step Installation Guide]]
 * [[Upgrade your project from pre-15.1 version to the latest AjaxControlToolkit]]
 * [[How to use bundling and CDN]]
