@@ -24,6 +24,6 @@ We worked hard to clean and add a structure to the entire source code tree. Unus
 We have removed features from past releases that were incomplete and/or experimental. For example, two major items that caused many issues and headaches was the malfunctioning support for Windows Azure and the so-called “jQueryzation” of ASP.NET AJAX Control Toolkit. 
 
 ## Bug fixes
-With the v15.1 release, we have addressed some major issues for the ASP.NET AJAX Control Toolkit. Restructuring and cleaning up the toolkit was just the starting point to fixing many of the bugs. We have even more plans for the toolkit so stay tuned#
+With the v15.1 release, we have addressed some major issues for the ASP.NET AJAX Control Toolkit. Restructuring and cleaning up the toolkit was just the starting point to fixing many of the bugs. We have even more plans for the toolkit so stay tuned!
 
 This release of the ASP.NET AJAX Control Toolkit is brought to you by [DevExpress](https://go.devexpress.com/AjaxControlToolkit_CodePlex_DevExpressHome.aspx).
