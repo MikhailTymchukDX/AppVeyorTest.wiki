@@ -35,7 +35,7 @@ _Google Chrome, Opera, FireFox, and Safari apply updates automatically, thus the
 The AJAX Control Toolkit contains a rich set of controls that you can use to build highly responsive and interactive Ajax-enabled ASP.NET Web Forms applications. 
 * [Download v15.1 installer](https://ajaxcontroltoolkit.codeplex.com/releases/view/615251)
 * [[Reference]]
-* [[Creating a сustom сontrol]
-* [[Creating a custom localization]
+* [[Creating a сustom сontrol]]
+* [[Creating a custom localization]]
 
 _Note: This content was moved from https://ajaxcontroltoolkit.codeplex.com/wikipage?action=Edit&title=Documentation&referringTitle=Home to this Documentation wiki. This is now the authoritative location of the AJAX Control Toolkit documentation._
