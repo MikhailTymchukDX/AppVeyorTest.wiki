@@ -1,6 +1,6 @@
-### Table of contents
+## Table of contents
 
-#### Articles
+### Articles
 * [[What’s New in v15.1]]
 * [[Step-by-Step Installation Guide]]
 * [[Upgrade your project from pre-15.1 version to the latest AjaxControlToolkit]]
@@ -9,7 +9,7 @@
 * [[Troubleshooting Installer Issues]]
 * [[FAQ]]
 
-#### Documentation
+### Documentation
 * [[Creating a сustom сontrol]]
 * [[Creating a custom localization]]
 
