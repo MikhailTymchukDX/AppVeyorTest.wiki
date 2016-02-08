@@ -1,6 +1,6 @@
 Check out these other helpful articles:
 
-* [What’s New in v15.1]
+* [[What’s New in v15.1|What’s New in v15.1]]
 * [Step-by-Step Installation Guide]
 * [Upgrade your project to AjaxControlToolkit v15.1]
 * [How to use bundling and CDN]
