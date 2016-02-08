@@ -1,15 +1,13 @@
 ## Table of contents
 
 ### Articles
-* [[What’s New in v15.1]]
 * [[Step-by-Step Installation Guide]]
 * [[Upgrade your project from pre-15.1 version to the latest AjaxControlToolkit]]
 * [[How to use bundling and CDN]]
-* [[ToolkitScriptManager Removed in v15.1, Use ScriptManager]]
-* [[Troubleshooting Installer Issues]]
-* [[FAQ]]
 * [[Creating a сustom сontrol]]
 * [[Creating a custom localization]]
+* [[Troubleshooting Installer Issues]]
+* [[FAQ]]
 
 ### Reference
 
