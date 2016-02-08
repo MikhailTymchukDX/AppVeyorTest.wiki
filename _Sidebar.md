@@ -8,12 +8,10 @@
 * [[ToolkitScriptManager Removed in v15.1, Use ScriptManager]]
 * [[Troubleshooting Installer Issues]]
 * [[FAQ]]
-
-### Documentation
 * [[Creating a сustom сontrol]]
 * [[Creating a custom localization]]
 
-**Reference**
+### Reference
 
 Controls:
 * [[Accordion]]
