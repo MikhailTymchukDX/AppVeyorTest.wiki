@@ -1,5 +1,3 @@
-## Upgrade your project to AjaxControlToolkit v16.1
-
 **Important note**: The  ASP.NET AJAX Control Toolkit v16.1 now requires that your project is using .NET framework v4.0 or higher. Projects targeting .NET framework v3.5 have to be migrated to a more recent .NET version before upgrading.
 
 ## 0 - Remove previous version
