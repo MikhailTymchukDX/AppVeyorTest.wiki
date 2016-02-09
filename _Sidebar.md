@@ -8,8 +8,8 @@
 
 ### Tuning and Extensibility
 * [[How to use bundling and CDN]]
-* [[Creating a custom control]]
 * [[Creating a custom localization]]
+* [[Creating a custom control]]
 * [[Contribute]]
 
 ### Reference
