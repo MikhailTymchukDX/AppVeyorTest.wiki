@@ -7,7 +7,7 @@
 * [[Creating a сustom сontrol]]
 * [[Creating a custom localization]]
 * [[Troubleshooting Installer Issues]]
-* [[FAQ]]
+* [[Uninstalling the AJAX Control Toolkit]]
 
 ### Reference
 
