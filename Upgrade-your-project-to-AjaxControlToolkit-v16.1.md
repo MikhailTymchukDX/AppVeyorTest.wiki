@@ -16,7 +16,7 @@ If you use the fully-qualified name for the ASP.NET AJAX Control Toolkit assembl
 ## 2 - Replace ToolkitScriptManager with ScriptManager
 The ToolkitScriptManager has been deprecated for the v15.1 release. Please use the standard ScriptManager control. It should be sufficient to change the tag name in the markup from <yourTagPrefix>:ToolkitScriptManager -> asp:ScriptManager. If you find any issues, then [please report them here](https://go.devexpress.com/AjaxControlToolkit_Web_Report_Issue.aspx).
 
-Refer to the "[ToolkitScriptManager Removed in v15.1, Use ScriptManager](###ToolkitScriptManager Removed in v15.1, Use ScriptManager)" section for details.
+Refer to the "[ToolkitScriptManager Removed in v15.1, Use ScriptManager](### ToolkitScriptManager Removed in v15.1, Use ScriptManager)" section for details.
 
 ## 3 - Clean up Web.config
 
