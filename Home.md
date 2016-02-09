@@ -4,7 +4,7 @@
 * [[Creating a сustom сontrol]]
 * [[Creating a custom localization]]
 * [[Troubleshooting Installer Issues]]
-* [[FAQ]]
+* [[Uninstalling the AJAX Control Toolkit]]
 
 ## System requirements
 * .NET Framework 4.0 and higher
