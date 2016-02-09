@@ -11,7 +11,8 @@
 
 | Name | Description |
 | --- | --- |
-| HorizontalOffset |  A distance to the horizontal edge of the browser in pixels from the same side of the target control. The default is 0.  |
+| HorizontalOffset |  A distance to the horizontal edge of the browser in pixels from the same side of the target control. The default is 0. |
+| horizontalSide | A horizontal side of the browser to anchor the control against. The default is the Left side. <br> *Getter name*: **get_horizontalSide()** <br> *Setter name*: **set_horizontalSide(value)** |
 | HorizontalSide |  A horizontal side of the browser to anchor the control against. The default is the Left.  |
 | ScrollEffectDuration |  Length of the scrolling effectn seconds when the target control is repositioned. The default is 1.  |
 | UseAnimation |  Whether or not to animate the element's transposition. The default is false.  |
