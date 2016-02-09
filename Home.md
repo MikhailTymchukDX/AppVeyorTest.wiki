@@ -8,7 +8,7 @@ The AJAX Control Toolkit contains a rich set of controls that you can use to bui
 * [[Uninstalling the AJAX Control Toolkit]]
 * [[Troubleshooting Installer Issues]]
 
-## Tuning and expanding
+## Tuning and Extensibility
 * [[How to use bundling and CDN]]
 * [[Creating a custom control]]
 * [[Creating a custom localization]]
