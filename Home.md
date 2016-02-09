@@ -12,6 +12,7 @@ The AJAX Control Toolkit contains a rich set of controls that you can use to bui
 * [[How to use bundling and CDN]]
 * [[Creating a custom control]]
 * [[Creating a custom localization]]
+* [[Contribute]]
 
 ## System requirements
 * .NET Framework 4.0 and higher
