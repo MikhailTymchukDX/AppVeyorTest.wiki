@@ -2,7 +2,7 @@
 
 ### Articles
 * [[Step-by-Step Installation Guide]]
-* [[Upgrade your project from pre-15.1 version to the latest AjaxControlToolkit]]
+* [[Upgrade your project to AjaxControlToolkit v16.1]]
 * [[How to use bundling and CDN]]
 * [[Creating a сustom сontrol]]
 * [[Creating a custom localization]]
