@@ -1,3 +1,5 @@
+The AJAX Control Toolkit contains a rich set of controls that you can use to build highly responsive and interactive Ajax-enabled ASP.NET Web Forms applications. 
+
 ## Installation
 * [[Step-by-Step Installation Guide]]
 * [[Upgrade your project to AjaxControlToolkit v16.1]]
@@ -31,9 +33,6 @@
 
 _Google Chrome, Opera, FireFox, and Safari apply updates automatically, thus there are no configuration recommendations for these browsers_
 
-## AJAX Control Toolkit Documentation
-
-The AJAX Control Toolkit contains a rich set of controls that you can use to build highly responsive and interactive Ajax-enabled ASP.NET Web Forms applications. 
-* [[Reference]]
+## Reference
 
 _Note: This content was moved from https://ajaxcontroltoolkit.codeplex.com/documentation to this Documentation wiki. This is now the authoritative location of the AJAX Control Toolkit documentation._
