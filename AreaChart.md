@@ -9,18 +9,41 @@
 
 ## Properties
 
-| Name | Description |
-| --- | --- |
-| BaseLineColor |  Base line color  |
-| CategoriesAxis |  Comma-separated text for each category rendered below X axis  |
-| CategoryAxisLineColor |  Category axis line color  |
-| ChartType |  A chart type. The default value is Basic.  |
-| ClientSeries |  A list of series.  |
-| DisplayValues |  Whether or not show series values.  |
-| Series |  A list of series with designer support.  |
-| ValueAxisLineColor |  Value axis line color  |
-| ValueAxisLines |  Value axis lines count. The default value is 9  |
+**BaseLineColor**
 
+Base line color 
+
+**CategoriesAxis**
+
+Comma-separated text for each category rendered below X axis
+
+**CategoryAxisLineColor**
+
+Category axis line color
+
+**ChartType**
+
+A chart type. The default value is Basic.
+
+**ClientSeries**
+
+A list of series.
+
+**DisplayValues**
+
+Whether or not show series values.
+
+**Series**
+
+A list of series with designer support.
+
+**ValueAxisLineColor**
+
+Value axis line color
+
+**ValueAxisLines**
+
+Value axis lines count. The default value is 9 
 
 ## Client properties
 
