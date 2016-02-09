@@ -1,9 +1,9 @@
 
 
 
-# BalloonPopupExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/BalloonPopup/BalloonPopup.aspx))
+# CalendarExtender ([demo](http://ajaxcontroltoolkit.devexpress.com/Calendar/Calendar.aspx))
 
- The BalloonPopupExtender control displays a popup which can contain any content. 
+ The Calendar control extender can be attached to any ASP.NET TextBox control. It provides client-side date-picking functionality with a customizable date format and UI in a popup control. 
 
 
 
@@ -11,253 +11,256 @@
 
 | Name | Description |
 | --- | --- |
-| BalloonPopupControlID |  The ID of the control to display  |
-| BalloonSize |  Optional setting specifying the size of balloon popup. (Small, Medium and Large). Default value is Small  |
-| BalloonStyle |  Optional setting specifying the theme of balloon popup. Default value is Rectangle  |
-| CustomClassName |  This is required if user choose BalloonStyle to Custom. This specifies the name of the css class for the custom theme  |
-| CustomCssUrl |  This is required if user choose BalloonStyle to Custom. This specifies the url of custom css which will display custom theme  |
-| DisplayOnClick |  Optional setting specifying whether to display balloon popup on the client onClick event. Default value is true  |
-| DisplayOnFocus |  Optional setting specifying whether to display balloon popup on the client onFocus event. Default value is false  |
-| DisplayOnMouseOver |  Optional setting specifying whether to display balloon popup on the client onMouseOver event. Default value is false  |
-| ExtenderControlID |  Extender control ID  |
-| OffsetX |  Optional X (horizontal) offset for the popup window (relative to the target control). Default value is 0  |
-| OffsetY |  Optional Y (vertical) offset for the popup window (relative to the target control). Default value is 0  |
-| OnHide |  The OnHide animation will be played each time the popup is hidden  |
-| OnShow |  The OnShow animation will be played each time the popup is displayed. The popup will be positioned correctly but hidden _**Remarks:**_ _The animation can use to display the popup along with any other visual effects_ |
-| Position |  Optional setting specifying where the popup should be positioned relative to the target control _**Remarks:**_ _(TopRight, TopLeft, BottomRight, BottomLeft, Auto) Default value is Auto_ |
-| ScrollBars |  Optional setting specifying whether to display scrollbar if contents are overflowing. Default value is Auto  |
-| UseShadow |  Optional setting specifying whether to display shadow of balloon popup or not  |
+| Animated |  Sets whether or not changing modes is animated. The default value is true  |
+| ClearTime |  Sets whether or not time should be cleared in edited date/time. The default value is false  |
+| CssClass |  The name of the Cascading Style Sheet class used to style the calendar.  |
+| DaysModeTitleFormat |  A format string used to display the Days Mode Title. The default value is MMMM, yyyy.  |
+| DefaultView |  The default view of the calender. The default value is Days.  |
+| EnabledOnClient |  Sets whether or not this behavior is available for the current element. The default value is true  |
+| EndDate |  The end date for a range.  |
+| FirstDayOfWeek |  The first day of the week. The default value is Default  |
+| Format |  A format string used to display the selected date. The default value is d  |
+| OnClientDateSelectionChanged |  A script that is executed when a new date is selected.  |
+| OnClientHidden |  A client script that is executed immediately after the calendar is hidden.  |
+| OnClientHiding |  A client script that is executed immediately before the calendar is hidden.  |
+| OnClientShowing |  A client script that is executed immediately before the calendar is displayed.  |
+| OnClientShown |  A client script that is executed immediately after the calendar is displayed.  |
+| PopupButtonID |  The ID of a control to show the calendar popup when clicked. If this value is not set, the calendar will pop up when the textbox receives focus.  |
+| PopupPosition |  The popup position of the calendar. The default value is BottomLeft.  |
+| SelectedDate |  The date that the calendar is initialized with.  |
+| StartDate |  The start date for a range.  |
+| TodaysDateFormat |  A format string used to display today's date. The default value is MMMM d, yyyy.  |
 
 
 ## Client properties
 
-**balloonPopopControlID**
+**animated**
 
- The ID of the control to display 
+ Sets whether or not changing modes is animated. The default is true 
 
-_Getter name:_ get_balloonPopupControlID()
+_Getter name:_ get_animated()
 
-_Setter name:_ set_balloonPopupControlID(value)
+_Setter name:_ set_animated(value)
 
 
 
-**balloonPopupPosition**
+**button**
 
- Optional setting specifying where the popup should be positioned relative to the target control. Default value is Auto 
+ The button to use to show the calendar (optional). 
 
-_Getter name:_ get_balloonPopupPosition()
+_Getter name:_ get_button()
 
-_Setter name:_ set_balloonPopupPosition(value)
+_Setter name:_ set_button(value)
 
 
 
-**balloonPopupStyle**
+**clearTime**
 
- Optional setting specifying the theme of balloon popup. Default value is Rectangle 
+ Determines whether or not time should be cleared in the edited date/time. The default is false 
 
-_Getter name:_ get_balloonPopupStyle()
+_Getter name:_ get_clearTime()
 
-_Setter name:_ set_balloonPopupStyle(value)
+_Setter name:_ set_clearTime(value)
 
 
 
-**balloonSize**
+**cssClass**
 
- Optional setting specifying the size of balloon popup. Default value is Small 
+ The name of a CSS class used to style the calendar. The default value is ajax\_\_calendar 
 
-_Getter name:_ get_balloonSize()
+_Getter name:_ get_cssClass()
 
-_Setter name:_ set_balloonSize(value)
+_Setter name:_ set_cssClass(value)
 
 
 
-**customClassName**
+**dayCell**
 
- This is required if user choose BalloonStyle to Custom. This specifies the name of the css class for the custom theme 
+ Gets a day cell at the specified row or column 
 
-_Getter name:_ get_customClassName()
+_Getter name:_ get_dayCell()
 
-_Setter name:_ set_customClassName(value)
 
 
+**daysModeTitleFormat**
 
-**displayOnClick**
+ A format string used to display Days Mode Title. The default value is MMMM, yyyy. 
 
- Optional setting specifying whether to display balloon popup on the client onClick event. Default value is true 
+_Getter name:_ get_daysModeTitleFormat()
 
-_Getter name:_ get_displayOnClick()
+_Setter name:_ set_daysModeTitleFormat(value)
 
-_Setter name:_ set_displayOnClick(value)
 
 
+**defaultView**
 
-**displayOnFocus**
+ The default view of the calender. The default value is Days. 
 
- Optional setting specifying whether to display balloon popup on the client onFocus event. Default value is false 
+_Getter name:_ get_defaultView()
 
-_Getter name:_ get_displayOnFocus()
+_Setter name:_ set_defaultView(value)
 
-_Setter name:_ set_displayOnFocus(value)
 
 
+**enabled**
 
-**displayOnMouseOver**
+ Determines whether or not this behavior is available for the current element. 
 
- Optional setting specifying whether to display balloon popup on the client onMouseOver event. Default value is false 
+_Getter name:_ get_enabled()
 
-_Getter name:_ get_displayOnMouseOver()
+_Setter name:_ set_enabled(value)
 
-_Setter name:_ set_displayOnMouseOver(value)
 
 
+**endDate**
 
-**extenderControlID**
+ The end date for a range. 
 
- Extender control ID 
+_Getter name:_ get_endDate()
 
-_Getter name:_ get_extenderControlID()
+_Setter name:_ set_endDate(value)
 
-_Setter name:_ set_extenderControlID(value)
 
 
+**firstDayOfWeek**
 
-**offsetX**
+ The first day of the week. The default value is Default 
 
- Optional X (horizontal) offset for the popup window (relative to the target control) 
+_Getter name:_ get_firstDayOfWeek()
 
-_Getter name:_ get_offsetX()
+_Setter name:_ set_firstDayOfWeek(value)
 
-_Setter name:_ set_offsetX(value)
 
 
+**format**
 
-**offsetY**
+ A format string used to display the selected date. The default value is d 
 
- Optional Y (horizontal) offset for the popup window (relative to the target control) 
+_Getter name:_ get_format()
 
-_Getter name:_ get_offsetY()
+_Setter name:_ set_format(value)
 
-_Setter name:_ set_offsetY(value)
 
 
+**isOpen**
 
-**onHide**
+ Determines whether or not the calendar is open. The default value is false 
 
- Generic OnHide Animation's JSON definition 
+_Getter name:_ get_isOpen()
 
-_Getter name:_ get_onHide()
 
-_Setter name:_ set_onHide(value)
 
+**popupPosition**
 
+ The popup position of the calendar. The default is BottomLeft 
 
-**onShow**
+_Getter name:_ get_popupPosition()
 
- Generic OnShow Animation's JSON definition 
+_Setter name:_ set_popupPosition(value)
 
-_Getter name:_ get_onShow()
 
-_Setter name:_ set_onShow(value)
 
+**selectedDate**
 
+ A date that the calendar is initialized with. 
 
-**onShowBehavior**
+_Getter name:_ get_selectedDate()
 
- Generic OnShow Animation's behavior 
+_Setter name:_ set_selectedDate(value)
 
-_Getter name:_ get_onShowBehavior()
 
 
+**startDate**
 
-**popupVisible**
+ The start date for the range. 
 
- Whether popup is visible. Default value is false 
+_Getter name:_ get_startDate()
 
-_Getter name:_ get_popupVisible()
+_Setter name:_ set_startDate(value)
 
 
 
-**scrollBars**
+**todayButton**
 
- Optional setting specifying whether to display scrollbar if contents are overflowing. Default value is Auto 
+ The button used to select today's date. 
 
-_Getter name:_ get_scrollBars()
+_Getter name:_ get_todayButton()
 
-_Setter name:_ set_scrollBars(value)
 
 
+**todaysDate**
 
-**useShadow**
+ The date to use for "Today". 
 
- Optional setting specifying whether to display shadow of balloon popup or not. Default value is true 
+_Getter name:_ get_todaysDate()
 
-_Getter name:_ get_useShadow()
+_Setter name:_ set_todaysDate(value)
 
-_Setter name:_ set_useShadow(value)
+
+
+**todaysDateFormat**
+
+ A format string used to display today's date. The default value is MMMM d, yyyy. 
+
+_Getter name:_ get_todaysDateFormat()
+
+_Setter name:_ set_todaysDateFormat(value)
+
+
+
+**visibleDate**
+
+ The date currently visible in the calendar. 
+
+_Getter name:_ get_visibleDate()
+
+_Setter name:_ set_visibleDate(value)
 
 
 
 ## Client methods
 
-**hidePopup()**
+**blur()**
 
- Hides the popup 
-
-
-
-**onHide()**
-
- Play the OnHide animation 
+ Blurs the calendar. 
 
 
 
-**onHideBehavior()**
+**focus()**
 
- Generic OnHide Animation's behavior 
-
-
-
-**onShow()**
-
- Play the OnShow animation 
+ Focuses the calendar. 
 
 
 
-**pageHeight()**
+**hide()**
 
- Calculates container height 
-
-
-
-**pageWidth()**
-
- Calculates container width 
+ Hides the calendar. 
 
 
 
-**posLeft()**
+**show()**
 
- Calculates popup left offset 
-
-
-
-**posTop()**
-
- Calculates popup top offset 
-
-
-
-**showPopup()**
-
- Shows the popup 
+ Shows the calendar. 
 
 
 
 ## Client events
 
+**dateSelectionChanged**
+
+ Fires when calendar date selection is changed. 
+
+_Add event handler method:_ add_dateSelectionChanged(handler)
+
+_Remove event handler method:_ remove_dateSelectionChanged(handler)
+
+_Raise event method:_ raise_dateSelectionChanged()
+
+
+
 **hidden**
 
- Fires when popup is hidden 
+ Fires after the calendar is hidden. 
 
 _Add event handler method:_ add_hidden(handler)
 
@@ -269,7 +272,7 @@ _Raise event method:_ raise_hidden()
 
 **hiding**
 
- Fires when popup is hiding 
+ Fires when the calendar is being hidden. 
 
 _Add event handler method:_ add_hiding(handler)
 
@@ -281,7 +284,7 @@ _Raise event method:_ raise_hiding()
 
 **showing**
 
- Fires when popup is showing 
+ Fires when the calendar is being shown. 
 
 _Add event handler method:_ add_showing(handler)
 
@@ -293,10 +296,11 @@ _Raise event method:_ raise_showing()
 
 **shown**
 
- Fires when popup is shown 
+ Fires after the calendar is shown. 
 
 _Add event handler method:_ add_shown(handler)
 
 _Remove event handler method:_ remove_shown(handler)
 
 _Raise event method:_ raise_shown()
+
