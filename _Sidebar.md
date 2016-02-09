@@ -1,13 +1,15 @@
 ## Table of contents
 
-### Articles
+### Installation
 * [[Step-by-Step Installation Guide]]
 * [[Upgrade your project to AjaxControlToolkit v16.1]]
+* [[Uninstalling the AJAX Control Toolkit]]
+* [[Troubleshooting Installer Issues]]
+
+### Tuning and expanding
 * [[How to use bundling and CDN]]
 * [[Creating a custom control]]
 * [[Creating a custom localization]]
-* [[Troubleshooting Installer Issues]]
-* [[Uninstalling the AJAX Control Toolkit]]
 
 ### Reference
 
