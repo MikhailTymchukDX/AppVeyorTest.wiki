@@ -10,6 +10,7 @@
 * [[How to use bundling and CDN]]
 * [[Creating a custom control]]
 * [[Creating a custom localization]]
+* [[Contribute]]
 
 ### Reference
 
